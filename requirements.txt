@@ -1,2 +1,5 @@
 pyzmq
 opencv-python
+fastapi
+uvicorn
+pydantic
