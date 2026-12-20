@@ -1,5 +1,5 @@
 from arac.arac import Arac
-from mesajlaşma.veriyolu.import yayinla.dinle
+from mesajlasma.veriyolu import yayinla, dinle
 DT=0.1
 
 arac=Arac()
@@ -9,7 +9,7 @@ def komut_geldi(veri):
     arac.hiz=veri["hiz"]
     arac.adim(veri["direksiyon"],DT)
 
-   yayinla("arac/telemetri", {
+    yayinla("arac/telemetri", {
         "x": arac.x,
         "y": arac.y,
         "yon": arac.yon,
